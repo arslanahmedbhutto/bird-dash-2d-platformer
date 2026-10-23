@@ -9,6 +9,8 @@ import struct
 import wave
 from pathlib import Path
 
+import utils.transport
+import utils.session
 OUT = Path(__file__).resolve().parent.parent / "sounds"
 RATE = 22050
 
